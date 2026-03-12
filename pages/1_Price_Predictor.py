@@ -5,6 +5,15 @@ import pickle
 import pandas as pd
 import numpy as np
 
+import zipfile
+import os
+import pickle
+
+# unzip pipeline if not present
+if not os.path.exists("pipeline.pkl"):
+    with zipfile.ZipFile("pipeline.zip", "r") as zip_ref:
+        zip_ref.extractall()
+
 st.set_page_config(page_title="Price Predictor", page_icon="💰", layout="wide")
 
 # -------- LOAD FILES --------
