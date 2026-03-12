@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+matplotlib
+seaborn
+wordcloud
+category_encoders
+xgboost
+shap
+streamlit-option-menu
+joblib
